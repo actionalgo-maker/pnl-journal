@@ -823,5 +823,16 @@
     "brokerage": 112.34,
     "fundAdded": 0,
     "fundWithdrawn": 0
+  },
+  {
+    "date": "2026-12-24",
+    "financialBalance": 685622.13,
+    "marginDue": -543400.4,
+    "freeFunds": 142221.73,
+    "fno": -1570.38,
+    "stocks": 0,
+    "brokerage": 33.38,
+    "fundAdded": 0,
+    "fundWithdrawn": 0
   }
 ]
